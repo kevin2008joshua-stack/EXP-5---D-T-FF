@@ -16,9 +16,11 @@ Q(next) = T ⊕ Q   (Q(next) = Q if T = 0, Q(next) = Q' if T = 1)
 
 ## Design / RTL Program
 
+<img width="1628" height="417" alt="Screenshot 2026-11-30 093924" src="https://github.com/user-attachments/assets/35e0a8a1-0995-46e5-b0cd-fa95b942471b" />
+
 ## Testbench Program
 
-
+<img width="1572" height="857" alt="Screenshot 2026-11-30 093938" src="https://github.com/user-attachments/assets/9e363e5c-c2c3-413e-a6ef-cda147385634" />
 
 ## Truth Table
 
@@ -79,28 +81,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 **## Output**
 
-
-## Viva-Voce Questions
-
-●	What is the difference between a latch and a flip-flop?
-
-●	Why is the D flip-flop also called a 'delay' element?
-
-●	How is a T flip-flop derived from a JK flip-flop?
-
-●	What is the characteristic equation of a T flip-flop, and what does it mean when T = 1?
-
-●	What is the difference between synchronous and asynchronous reset? Which one is used here?
-
-●	Why is posedge used in the sensitivity list, and what does 'posedge clk or posedge rst' achieve?
-
-●	What is the purpose of a Verilog testbench?
-
-●	Why is a VCD file generated, and what does $dumpvars(0, tb) do?
-
-●	How would you construct a T flip-flop using a D flip-flop and an XOR gate?
-
-●	How can a chain of T flip-flops be used to build an asynchronous binary counter?
+<img width="1360" height="679" alt="WhatsApp Image 2026-11-30 at 10 17 57" src="https://github.com/user-attachments/assets/5f483e03-4442-403f-a401-d79249ec4918" />
 
 ## Result
 
